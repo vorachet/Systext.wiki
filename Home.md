@@ -20,5 +20,5 @@ The main design goal of Systext is to provide lightweight systems modeling that 
 
 # Examples
 
-* [Structural Model 1](ST1.md)
-* [Finite State Machine Model 1](FSM1.md)
+* [Structural Model 1](ST1)
+* [Finite State Machine Model 1](FSM1)
