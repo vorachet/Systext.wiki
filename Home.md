@@ -20,6 +20,6 @@ The main design goal of Systext is to provide lightweight systems modeling that 
 
 # Examples
 
-* [Structural Model](ST1)
-* [Finite State Machine Model](FSM1)
-* [Constraint Models](FSM1)
+* [Structural Model](StructureAndEvent)
+* [Finite State Machine Model](FiniteStateMachine)
+* [Constraint Models](ConstraintModel)

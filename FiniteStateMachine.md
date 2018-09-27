@@ -9,7 +9,6 @@ https://cdn.rawgit.com/vorachet/Systext/9ddf28b1/Examples/FSMSimulationDemoDoc.h
 [fsmExamples_ByModeler.syt](https://github.com/vorachet/Systext/blob/master/Examples/fsmExamples_ByModeler.syt)
 
 ```
-
 @Model FSMExamplesByModeler
 Elevator {
     up() {}        down() {}
